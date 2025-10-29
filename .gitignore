@@ -1,0 +1,14 @@
+# Jupyter и временные файлы
+.ipynb_checkpoints/
+*.pyc
+__pycache__/
+
+# Чувствительные данные
+connection.env
+*.db
+*.sqlite
+
+# Системные файлы
+.DS_Store
+*.log
+*.tmp
